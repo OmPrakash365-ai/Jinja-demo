@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Jinja Page</title>
+</head>
+<body>
+    <h1>Hello from Jinja2 </h1>
+
+    <p>Welcome, {{ name }}</p>
+
+    <p>Today you are learning {{ topic }}</p>
+
+    <ul>
+    {% for item in items %}
+        <li>{{ item }}</li>
+    {% endfor %}
+    </ul>
+
+    <a href="{{ url('jinja_dashboard') }}">Refresh</a>
+</body>
+</html>
